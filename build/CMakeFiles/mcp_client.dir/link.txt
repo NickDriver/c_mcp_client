@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmcp_client.a CMakeFiles/mcp_client.dir/src/mcp_json.c.o CMakeFiles/mcp_client.dir/src/mcp_transport_stdio.c.o CMakeFiles/mcp_client.dir/src/mcp_transport_http.c.o CMakeFiles/mcp_client.dir/src/mcp_client.c.o CMakeFiles/mcp_client.dir/src/mcp_tls_openssl.c.o
+/usr/bin/ranlib libmcp_client.a

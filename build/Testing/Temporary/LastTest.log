@@ -1,0 +1,35 @@
+Start testing: Apr 21 10:40 PDT
+----------------------------------------------------------
+1/2 Testing: json
+1/2 Test: json
+Command: "/home/nickchel/webdev/c_mcp_client/build/mcp_test_json"
+Directory: /home/nickchel/webdev/c_mcp_client/build
+"json" start time: Apr 21 10:40 PDT
+Output:
+----------------------------------------------------------
+json: OK
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"json" end time: Apr 21 10:40 PDT
+"json" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/2 Testing: client
+2/2 Test: client
+Command: "/home/nickchel/webdev/c_mcp_client/build/mcp_test_client"
+Directory: /home/nickchel/webdev/c_mcp_client/build
+"client" start time: Apr 21 10:40 PDT
+Output:
+----------------------------------------------------------
+client: OK
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"client" end time: Apr 21 10:40 PDT
+"client" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Apr 21 10:40 PDT

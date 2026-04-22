@@ -1,0 +1,62 @@
+[
+{
+  "directory": "/home/nickchel/webdev/c_mcp_client/build",
+  "command": "/usr/bin/cc -DMCP_WITH_TLS=1 -D_POSIX_C_SOURCE=200809L -I/home/nickchel/webdev/c_mcp_client/include -I/home/nickchel/webdev/c_mcp_client/src -g -std=c2x -fPIC -fvisibility=hidden -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Wsign-conversion -Wstrict-prototypes -Wmissing-prototypes -Wnull-dereference -Wdouble-promotion -Wformat=2 -Wcast-align -Wcast-qual -fno-common -o CMakeFiles/mcp_client.dir/src/mcp_json.c.o -c /home/nickchel/webdev/c_mcp_client/src/mcp_json.c",
+  "file": "/home/nickchel/webdev/c_mcp_client/src/mcp_json.c",
+  "output": "CMakeFiles/mcp_client.dir/src/mcp_json.c.o"
+},
+{
+  "directory": "/home/nickchel/webdev/c_mcp_client/build",
+  "command": "/usr/bin/cc -DMCP_WITH_TLS=1 -D_POSIX_C_SOURCE=200809L -I/home/nickchel/webdev/c_mcp_client/include -I/home/nickchel/webdev/c_mcp_client/src -g -std=c2x -fPIC -fvisibility=hidden -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Wsign-conversion -Wstrict-prototypes -Wmissing-prototypes -Wnull-dereference -Wdouble-promotion -Wformat=2 -Wcast-align -Wcast-qual -fno-common -o CMakeFiles/mcp_client.dir/src/mcp_transport_stdio.c.o -c /home/nickchel/webdev/c_mcp_client/src/mcp_transport_stdio.c",
+  "file": "/home/nickchel/webdev/c_mcp_client/src/mcp_transport_stdio.c",
+  "output": "CMakeFiles/mcp_client.dir/src/mcp_transport_stdio.c.o"
+},
+{
+  "directory": "/home/nickchel/webdev/c_mcp_client/build",
+  "command": "/usr/bin/cc -DMCP_WITH_TLS=1 -D_POSIX_C_SOURCE=200809L -I/home/nickchel/webdev/c_mcp_client/include -I/home/nickchel/webdev/c_mcp_client/src -g -std=c2x -fPIC -fvisibility=hidden -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Wsign-conversion -Wstrict-prototypes -Wmissing-prototypes -Wnull-dereference -Wdouble-promotion -Wformat=2 -Wcast-align -Wcast-qual -fno-common -o CMakeFiles/mcp_client.dir/src/mcp_transport_http.c.o -c /home/nickchel/webdev/c_mcp_client/src/mcp_transport_http.c",
+  "file": "/home/nickchel/webdev/c_mcp_client/src/mcp_transport_http.c",
+  "output": "CMakeFiles/mcp_client.dir/src/mcp_transport_http.c.o"
+},
+{
+  "directory": "/home/nickchel/webdev/c_mcp_client/build",
+  "command": "/usr/bin/cc -DMCP_WITH_TLS=1 -D_POSIX_C_SOURCE=200809L -I/home/nickchel/webdev/c_mcp_client/include -I/home/nickchel/webdev/c_mcp_client/src -g -std=c2x -fPIC -fvisibility=hidden -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Wsign-conversion -Wstrict-prototypes -Wmissing-prototypes -Wnull-dereference -Wdouble-promotion -Wformat=2 -Wcast-align -Wcast-qual -fno-common -o CMakeFiles/mcp_client.dir/src/mcp_client.c.o -c /home/nickchel/webdev/c_mcp_client/src/mcp_client.c",
+  "file": "/home/nickchel/webdev/c_mcp_client/src/mcp_client.c",
+  "output": "CMakeFiles/mcp_client.dir/src/mcp_client.c.o"
+},
+{
+  "directory": "/home/nickchel/webdev/c_mcp_client/build",
+  "command": "/usr/bin/cc -DMCP_WITH_TLS=1 -D_POSIX_C_SOURCE=200809L -I/home/nickchel/webdev/c_mcp_client/include -I/home/nickchel/webdev/c_mcp_client/src -g -std=c2x -fPIC -fvisibility=hidden -Wall -Wextra -Wpedantic -Wshadow -Wconversion -Wsign-conversion -Wstrict-prototypes -Wmissing-prototypes -Wnull-dereference -Wdouble-promotion -Wformat=2 -Wcast-align -Wcast-qual -fno-common -o CMakeFiles/mcp_client.dir/src/mcp_tls_openssl.c.o -c /home/nickchel/webdev/c_mcp_client/src/mcp_tls_openssl.c",
+  "file": "/home/nickchel/webdev/c_mcp_client/src/mcp_tls_openssl.c",
+  "output": "CMakeFiles/mcp_client.dir/src/mcp_tls_openssl.c.o"
+},
+{
+  "directory": "/home/nickchel/webdev/c_mcp_client/build",
+  "command": "/usr/bin/cc  -I/home/nickchel/webdev/c_mcp_client/include -g -std=c2x -Wall -Wextra -Wpedantic -o CMakeFiles/mcp_demo.dir/examples/demo.c.o -c /home/nickchel/webdev/c_mcp_client/examples/demo.c",
+  "file": "/home/nickchel/webdev/c_mcp_client/examples/demo.c",
+  "output": "CMakeFiles/mcp_demo.dir/examples/demo.c.o"
+},
+{
+  "directory": "/home/nickchel/webdev/c_mcp_client/build",
+  "command": "/usr/bin/cc  -I/home/nickchel/webdev/c_mcp_client/include -g -std=c2x -Wall -Wextra -Wpedantic -o CMakeFiles/mcp_demo_http.dir/examples/demo_http.c.o -c /home/nickchel/webdev/c_mcp_client/examples/demo_http.c",
+  "file": "/home/nickchel/webdev/c_mcp_client/examples/demo_http.c",
+  "output": "CMakeFiles/mcp_demo_http.dir/examples/demo_http.c.o"
+},
+{
+  "directory": "/home/nickchel/webdev/c_mcp_client/build",
+  "command": "/usr/bin/cc  -I/home/nickchel/webdev/c_mcp_client/include -g -std=c2x -Wall -Wextra -Wpedantic -o CMakeFiles/mcp_test_mock_server.dir/tests/mock_server.c.o -c /home/nickchel/webdev/c_mcp_client/tests/mock_server.c",
+  "file": "/home/nickchel/webdev/c_mcp_client/tests/mock_server.c",
+  "output": "CMakeFiles/mcp_test_mock_server.dir/tests/mock_server.c.o"
+},
+{
+  "directory": "/home/nickchel/webdev/c_mcp_client/build",
+  "command": "/usr/bin/cc  -I/home/nickchel/webdev/c_mcp_client/src -I/home/nickchel/webdev/c_mcp_client/include -g -std=c2x -Wall -Wextra -Wpedantic -o CMakeFiles/mcp_test_json.dir/tests/test_json.c.o -c /home/nickchel/webdev/c_mcp_client/tests/test_json.c",
+  "file": "/home/nickchel/webdev/c_mcp_client/tests/test_json.c",
+  "output": "CMakeFiles/mcp_test_json.dir/tests/test_json.c.o"
+},
+{
+  "directory": "/home/nickchel/webdev/c_mcp_client/build",
+  "command": "/usr/bin/cc -DMCP_MOCK_SERVER_PATH=\\\"/home/nickchel/webdev/c_mcp_client/build/mcp_test_mock_server\\\" -I/home/nickchel/webdev/c_mcp_client/src -I/home/nickchel/webdev/c_mcp_client/include -g -std=c2x -Wall -Wextra -Wpedantic -o CMakeFiles/mcp_test_client.dir/tests/test_client.c.o -c /home/nickchel/webdev/c_mcp_client/tests/test_client.c",
+  "file": "/home/nickchel/webdev/c_mcp_client/tests/test_client.c",
+  "output": "CMakeFiles/mcp_test_client.dir/tests/test_client.c.o"
+}
+]

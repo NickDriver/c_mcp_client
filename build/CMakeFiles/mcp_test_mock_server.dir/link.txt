@@ -1,0 +1,1 @@
+/usr/bin/cc -g -Wl,--dependency-file=CMakeFiles/mcp_test_mock_server.dir/link.d CMakeFiles/mcp_test_mock_server.dir/tests/mock_server.c.o -o mcp_test_mock_server  libmcp_client.a /usr/lib/x86_64-linux-gnu/libssl.so /usr/lib/x86_64-linux-gnu/libcrypto.so

@@ -1,0 +1,1 @@
+/usr/bin/cc -g -Wl,--dependency-file=CMakeFiles/mcp_demo_http.dir/link.d CMakeFiles/mcp_demo_http.dir/examples/demo_http.c.o -o mcp_demo_http  libmcp_client.a /usr/lib/x86_64-linux-gnu/libssl.so /usr/lib/x86_64-linux-gnu/libcrypto.so

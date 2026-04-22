@@ -1,0 +1,12 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+
+set(MCP_WITH_TLS @MCP_WITH_TLS@)
+if(MCP_WITH_TLS)
+    find_dependency(OpenSSL)
+endif()
+
+include("${CMAKE_CURRENT_LIST_DIR}/mcp_clientTargets.cmake")
+
+check_required_components(mcp_client)

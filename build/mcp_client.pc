@@ -1,0 +1,12 @@
+prefix=/usr/local
+exec_prefix=${prefix}
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+Name: mcp_client
+Description: Model Context Protocol client SDK in pure C23
+Version: 0.1.0
+Requires.private: openssl
+Libs: -L${libdir} -lmcp_client
+Libs.private: 
+Cflags: -I${includedir}

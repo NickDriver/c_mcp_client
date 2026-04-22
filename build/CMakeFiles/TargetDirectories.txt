@@ -1,0 +1,13 @@
+/home/nickchel/webdev/c_mcp_client/build/CMakeFiles/mcp_client.dir
+/home/nickchel/webdev/c_mcp_client/build/CMakeFiles/mcp_demo.dir
+/home/nickchel/webdev/c_mcp_client/build/CMakeFiles/mcp_demo_http.dir
+/home/nickchel/webdev/c_mcp_client/build/CMakeFiles/mcp_test_mock_server.dir
+/home/nickchel/webdev/c_mcp_client/build/CMakeFiles/mcp_test_json.dir
+/home/nickchel/webdev/c_mcp_client/build/CMakeFiles/mcp_test_client.dir
+/home/nickchel/webdev/c_mcp_client/build/CMakeFiles/test.dir
+/home/nickchel/webdev/c_mcp_client/build/CMakeFiles/edit_cache.dir
+/home/nickchel/webdev/c_mcp_client/build/CMakeFiles/rebuild_cache.dir
+/home/nickchel/webdev/c_mcp_client/build/CMakeFiles/list_install_components.dir
+/home/nickchel/webdev/c_mcp_client/build/CMakeFiles/install.dir
+/home/nickchel/webdev/c_mcp_client/build/CMakeFiles/install/local.dir
+/home/nickchel/webdev/c_mcp_client/build/CMakeFiles/install/strip.dir
